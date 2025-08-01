@@ -1,4 +1,3 @@
-html_content = """
 <!-- PASTE THE FULL HTML CODE HERE -->
 <!DOCTYPE html>
 <html lang="en">
